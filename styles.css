@@ -1,2 +1,18 @@
+/* Reset default browser margins so the holder fits the screen cleanly */
+body {
+  margin: 0;
+}
 
-/* Your CSS Code here. */
+.holder {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+  width: 100vw;
+  height: 100vh;
+}
+
+.item-1 {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+}
